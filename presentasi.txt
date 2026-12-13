@@ -1,0 +1,224 @@
+PRESENTASI LANDING PAGE AVENGERS: DOOMSDAY
+===========================================
+
+PEMBAGIAN KELOMPOK
+- Anggota 1: Pembukaan, teknologi, intro, navigasi, hero.
+- Anggota 2: About, How to Watch, Comics, Gallery.
+- Anggota 3: Story, footer, responsif, aksesibilitas, penutup.
+- Durasi: 8-12 menit.
+
+===========================================
+ANGGOTA 1 - PEMBUKAAN DAN FITUR UTAMA
+===========================================
+
+SLIDE 1 - JUDUL
+
+Selamat pagi/siang. Kami akan mempresentasikan landing page promosi
+Avengers: Doomsday.
+
+Website ini merupakan fan-made promotional landing page untuk memperkenalkan
+film, karakter Doctor Doom, rekomendasi komik, dan informasi cara menonton.
+Website ini bukan website resmi Marvel atau Disney. Disclaimer tersebut juga
+ditampilkan pada bagian footer.
+
+SLIDE 2 - TEKNOLOGI
+
+Project ini menggunakan React 19, Vite, Tailwind CSS, OGL/WebGL, Canvas,
+IntersectionObserver, HTML, dan CSS.
+
+React digunakan untuk membuat komponen dan interaksi. Vite digunakan sebagai
+development server dan build tool. Tailwind digunakan untuk styling responsif.
+OGL/WebGL digunakan pada gallery dan efek cursor. Canvas digunakan untuk
+transisi halftone pada gambar hero.
+
+File utama berada di src. Gambar hero dan gallery berada di public.
+
+SLIDE 3 - INTRO MARVEL
+
+Saat halaman dibuka, pengguna melihat kotak merah dengan teks MARVEL.
+Kotak menyapu dari kiri, huruf muncul satu per satu, lalu kotak melakukan
+zoom sampai pengguna masuk ke hero.
+
+Animasi ini dibuat pada komponen MarvelIntro.jsx. Komponen juga mendukung
+prefers-reduced-motion agar gerakan dapat dikurangi bagi pengguna yang
+memerlukan aksesibilitas tersebut.
+
+SLIDE 4 - NAVIGASI DAN BAHASA
+
+Navbar desktop menggunakan GooeyNav. Menu aktif ditandai pill putih dan
+efek partikel cair. Pada mobile, navbar berubah menjadi tombol hamburger.
+
+Section aktif dideteksi menggunakan IntersectionObserver.
+
+Tersedia toggle bahasa English dan Bahasa Indonesia. Semua teks disimpan
+di translations.js agar mudah dikelola.
+
+SLIDE 5 - HERO INTERAKTIF
+
+Hero menampilkan judul besar DOOMSDAY, narasi promosi, teks vertikal,
+countdown, dan artwork karakter.
+
+Gambar awal menampilkan Iron Man. Saat diklik, gambar berubah menjadi
+Doctor Doom melalui efek halftone Canvas. Klik berikutnya mengembalikan
+gambar awal.
+
+Kursor menghasilkan spotlight halftone. Saat pengguna scroll, gambar zoom
+dan fokus ke wajah karakter. Hero juga mendukung keyboard Enter dan Space.
+
+DEMO ANGGOTA 1
+1. Klik gambar hero.
+2. Tunjukkan perubahan Iron Man menjadi Doctor Doom.
+3. Scroll hero untuk menunjukkan efek zoom.
+4. Tunjukkan countdown.
+
+===========================================
+ANGGOTA 2 - KONTEN DAN GALERI
+===========================================
+
+SLIDE 6 - ABOUT
+
+Section About menjelaskan siapa Doctor Doom dalam Marvel Comics.
+
+Informasi yang ditampilkan:
+- Nama asli: Victor von Doom.
+- Kemunculan pertama: Fantastic Four #5, tahun 1962.
+- Pencipta: Stan Lee dan Jack Kirby.
+- Wilayah kekuasaan: Latveria.
+- Pemeran film: Robert Downey Jr.
+
+Section ini memiliki tombol menuju komik dan cara menonton. Visualnya
+menggunakan background gelap, pola titik, serta glow hijau dan merah.
+
+SLIDE 7 - HOW TO WATCH
+
+Section ini membantu pengguna mencari tempat menonton atau membaca.
+
+Delapan layanan yang ditampilkan:
+1. Cinema XXI.
+2. CGV Cinemas.
+3. Cinépolis.
+4. TIX ID.
+5. Disney+.
+6. Netflix.
+7. Apple TV, Google Play, dan Prime Video.
+8. Marvel Unlimited.
+
+Setiap kartu berisi nama platform, kategori, catatan, tiga langkah penggunaan,
+dan tombol menuju website resmi. Kartu memiliki reveal animation, hover lift,
+shadow, radial glow, serta progress ring berbasis SVG.
+
+SLIDE 8 - COMICS
+
+Section Comics berisi rekomendasi komik Doctor Doom:
+- Fantastic Four #5.
+- Doctor Strange & Doctor Doom: Triumph and Torment.
+- Books of Doom.
+- Doomwar.
+- Secret Wars 2015.
+- Infamous Iron Man.
+
+Setiap kartu berisi judul, tahun, kreator, deskripsi, dan link Marvel.com,
+Marvel Unlimited, Amazon, serta Google Play Books.
+
+Cover komik dibuat dengan CSS menggunakan gradient, pola halftone, label,
+dan angka tahun besar. Jadi cover tidak bergantung pada gambar eksternal.
+
+SLIDE 9 - GALLERY WEBGL
+
+Gallery menampilkan delapan visual bertema Latveria dan Doctor Doom.
+Gallery dibuat menggunakan OGL dan WebGL.
+
+Fitur gallery:
+- Autoplay setiap empat detik.
+- Klik untuk fokus pada gambar.
+- Drag pada desktop.
+- Touch interaction pada mobile.
+- Caption judul dan subtitle.
+- Animasi intro dan efek liquid.
+
+DEMO ANGGOTA 2
+1. Tunjukkan perpindahan otomatis gambar.
+2. Klik salah satu gambar.
+3. Tunjukkan drag atau swipe.
+
+===========================================
+ANGGOTA 3 - STORY, RESPONSIF, PENUTUP
+===========================================
+
+SLIDE 10 - STORY / CHRONICLE
+
+Section Story menampilkan kronologi Doctor Doom di komik:
+- 1962: Debut Doctor Doom.
+- 1964: Origin atau asal-usul karakter.
+- 1984: Stealing a god's power dalam Secret Wars.
+- 1989: Triumph and Torment.
+- 2005: Books of Doom.
+- 2015: God Emperor dalam Secret Wars.
+- 2016: Infamous Iron Man.
+
+Timeline mengikuti posisi scroll. Item yang sudah dilewati menjadi lebih
+terang, titiknya berubah hijau, dan muncul efek glow.
+
+SLIDE 11 - FOOTER DAN CTA
+
+Footer menjadi penutup sekaligus call-to-action.
+
+Isinya meliputi ajakan menonton, tombol Find showtimes/Cari jadwal, tombol
+kembali ke atas, link menu, link Marvel/Disney/Marvel Unlimited, informasi
+film, status countdown, dan disclaimer fan project.
+
+Footer juga menampilkan wordmark besar DOOMSDAY.
+
+SLIDE 12 - RESPONSIF DAN AKSESIBILITAS
+
+Pada desktop, navbar lengkap dan grid How to Watch menjadi empat kolom.
+Pada tablet dan mobile, grid menjadi dua atau satu kolom dan navbar berubah
+menjadi menu hamburger.
+
+Efek cursor WebGL dimatikan pada perangkat touch untuk menghemat performa.
+
+Fitur aksesibilitas yang tersedia:
+- Alt text pada gambar gallery.
+- Aria-label pada tombol interaktif.
+- Keyboard activation pada hero.
+- Focus-visible pada carousel.
+- prefers-reduced-motion.
+- Semantic section, nav, dan footer.
+
+SLIDE 13 - KESIMPULAN
+
+Landing page ini menggabungkan informasi dan pengalaman visual interaktif.
+Fitur utamanya adalah hero Iron Man/Doctor Doom, countdown, navigasi bilingual,
+informasi karakter, cara menonton, rekomendasi komik, gallery WebGL, dan
+timeline cerita.
+
+Pengembangan berikutnya yang disarankan:
+- Tambahkan fallback ketika WebGL tidak tersedia.
+- Tambahkan automated test.
+- Perbarui link dan jadwal rilis sebelum deployment.
+- Gunakan aset final yang memiliki lisensi.
+
+Terima kasih.
+
+===========================================
+URUTAN DEMO
+===========================================
+
+1. Buka halaman dan tunggu intro MARVEL selesai.
+2. Tunjukkan navbar dan toggle EN/ID.
+3. Klik hero untuk mengubah Iron Man menjadi Doctor Doom.
+4. Tunjukkan countdown dan efek scroll.
+5. Buka About.
+6. Tunjukkan How to Watch.
+7. Tunjukkan Comics dan link eksternal.
+8. Uji Gallery dengan klik, drag, atau swipe.
+9. Scroll Story Timeline.
+10. Tutup dengan CTA dan disclaimer footer.
+
+===========================================
+PEMBAGIAN WAKTU
+===========================================
+
+Anggota 1: 3-4 menit, Slide 1-5.
+Anggota 2: 2-3 menit, Slide 6-9.
+Anggota 3: 3-4 menit, Slide 10-13.
